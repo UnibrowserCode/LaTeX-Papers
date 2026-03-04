@@ -1,4 +1,5 @@
 *.aux
 *.log
 *.synctex
-# *.synctex.gz
+*.synctex.gz
+*.gz

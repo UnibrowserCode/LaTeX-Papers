@@ -1,7 +1,8 @@
 \documentclass[]{article}
-\usepackage{fancyhdr}
-\usepackage{lipsum}
+\usepackage{fancyhdr} % for fancy formatting
+\usepackage{lipsum} % lorem lipsum or whatever
 \usepackage{graphicx} % for images (graphs, etc.)
+\usepackage{svg}
 
 \title{Loan Officer — Case Study}
 \author{Thomas Lorsch}
@@ -17,7 +18,7 @@
 % Make all plain pages (like first page) use the same style
 \fancypagestyle{plain}{
   \fancyhf{}
-  \fancyhead[L]{Loan Officer Case Study}
+  \fancyhead[L]{Investment Portfolio Case Study}
   \fancyhead[R]{\thepage}
 }
 
@@ -26,8 +27,12 @@
 \renewcommand{\thefootnote}{\textit{\alph{footnote}}}
 % \renewcommand{\thefootnote}{\textit{\Roman{footnote}}} % upercase roman
 
-
-
+% Quoting
+\makeatletter
+\renewenvironment{quote}
+   {\list{}{\rightmargin=\leftmargin\topsep=0pt}\item\relax}
+   {\endlist}
+\makeatother
 
 %| ======== END PREAMBLE ======== |%
 \begin{document}
@@ -35,57 +40,30 @@
 \maketitle
 
 \begin{abstract}
-The purpose of this paper is to provide evidence as to why or why not the fictional character, Roselyn Emmerts, who is a loan officer, should loan money on behalf of the bank to fictional character, Jacob Kowalski. Jacob intends on using the money to begin a bakery. The option chosen is to provide the loan to Jacob Kowalski.
+The purpose of this paper is to demonstrate why the fictional character, Benjamin Tippets, should follow Warren Buffet's investment methodology, as opposed to Ray Dalio's. That is, 90\% of his money in the S\&P 500 fund and 10\% in short term stocks and bonds, as opposed to a more varied approach taken by Ray Dalio.
 \end{abstract}
 
 
-%| ==== Overview ==== |%
-\section{Overview}
-
-\begin{itemize}
-    \item Loaner: Roselyn Emmerts
-    \item Loanee: Jacob Kowalski
-    \item Loan Amount: \$35,000
-    \item \textbf{Minimums:}
+%| ==== Introduction ==== |%
+\section{Introduction}
+This paper is brief, as the conclusion reached is simple.\\
+The scenario:\\
+\begin{quote} Fictional character Benjamin Tippet wishes to invest in the stock market. The two portfolio strategies he has come up with are:
     \begin{itemize}
-        \item Min Yearly Interest: 10\%
-        \item Min Monthly Interest: $0.8\overline{3}\%$
-        \item Min Loan Term: 3 Years
+        \item 90\% S\&P 500, 10\% short term stocks and bonds (similar to Warren Buffet's investment strategy)
+        \item 40\% long-term bonds, 30\% S\&P 500, 15\% intermediate-term bonds, 7.5\% gold, 7.5\% commodities (following Ray Dalio's investment strategy)
     \end{itemize}
-    \item \textbf{Maximums:}
-    \begin{itemize}
-        \item Max Yearly Interest: 17.5\%
-        \item Max Monthly Interest: $1.458\overline{3}\%$
-        \item Max Loan Term: 7 Years
-    \end{itemize}
-    \item \textbf{Chosen:}
-    \begin{itemize}
-        \item Yearly Interest: 12\%
-        \item Monthly Interest: 1\%
-        \item Lockout Period\footnote{Lockout period: loanee cannot pay off early.}: 3 Years
-        \item Maturity Date\footnote{Maturity date: latest loan payoff date.}: 5 Years
-    \end{itemize}
-\end{itemize}
-
-%| == The Bakery == |%
-\subsection{The Bakery}
-Est. Revenue\footnote{Revenue is money earned, regardless of expenses.} (Year 1): \$51,000\\
-\textbf{Expenses:}
-\begin{itemize}
-    \begin{itemize}
-        \item Remodel: \$2,900
-        \item Kitchen Equipment: \$17,900
-        \item Marketing and Store Design: \$2,400
-        \item Working Capital\footnote{In regard to expenses, `working capital' is }: \$8,000
-        \item Total: 30,300
-    \end{itemize}
-    \item Loan minus Expenses: \$4,700
-    \item Profit (Year 1):
-\end{itemize}
+    His income is \$100,000/year, and he intends on investing 40\% of it yearly into his portfolio.
+\end{quote}
+between the two portfolio options is simple. Although finance is subject to opinion in most cases, I am inclined to say that many of my points are irrefutable.\\
+The reasoning and mathematical factors that influenced this paper's final decision — to invest Benjamin Tippet's cash using Warren Buffet's portfolio strategy — are explained throughout.
 
 
+%| == Overview ==
+\subsection{Overview}
+something
 
-%| ======== END DOCUMENT ========
+%| ======== END DOCUMENT ======== |%
 \end{document}
 
 
